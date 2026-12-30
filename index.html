@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giorgos Theodorou</title>
-<meta name="description" content="Giorgos Theodorou — Computer Science student at NKUA working on systems, security and data automation.">
+<title>Giorgos Theodorou | Systems, AI &amp; Security</title>
+<meta name="description" content="Giorgos Theodorou — Computer Science student at NKUA focused on systems, AI and security.">
 <meta property="og:title" content="Giorgos Theodorou">
-<meta property="og:description" content="CS @ NKUA">
+<meta property="og:description" content="Systems, AI and security. Computer Science student at NKUA, Athens.">
 <meta property="og:image" content="https://github.com/theodoroug13.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f766e'/><text x='16' y='22' font-family='monospace' font-size='15' font-weight='700' fill='white' text-anchor='middle'>GT</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,16 +72,24 @@ ul.pts li{margin-bottom:6px}
 .chip{font-family:var(--mono);font-size:12px;background:var(--chip);color:var(--muted);padding:2px 8px;border-radius:5px}
 
 /* projects */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.filters button{font:500 13px var(--sans);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 @media (max-width:640px){.grid{grid-template-columns:1fr}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;display:flex;flex-direction:column}
-.card[hidden]{display:none}
+.card.wide{grid-column:1/-1}
+.group{font-size:17px;font-weight:600;margin:32px 0 14px}
+h2+.group{margin-top:0}
 .card h3{font-size:16px;margin:0 0 6px}
 .card p{margin:0 0 4px;font-size:15px;color:var(--muted)}
 .card .chips{margin-top:auto;padding-top:12px}
+.card .result{color:var(--ink);font-size:16px}
+.card .result strong{color:var(--accent)}
+.card .pts{font-size:15px;color:var(--muted);margin-top:8px}
+.card .pts strong{color:var(--ink);font-weight:600}
+.how{background:var(--accent-soft);border-radius:8px;padding:14px 16px;margin-top:10px}
+.how h4{margin:0 0 6px;font-size:15px;font-weight:600}
+.card .how p{color:var(--ink);margin:0}
+.card .how p+p{margin-top:8px}
+.card .status{font-family:var(--mono);font-size:13px;margin-top:10px;color:var(--muted)}
 .card .repo{font-family:var(--mono);font-size:13px;margin-top:10px}
 
 .skills{display:grid;grid-template-columns:170px 1fr;gap:10px 20px;font-size:15px}
@@ -92,19 +100,24 @@ ul.pts li{margin-bottom:6px}
 .note{font-size:14px;color:var(--muted);margin-top:16px!important}
 .lead{margin:-8px 0 22px;color:var(--muted)}
 .interests,.beyond{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-@media (max-width:640px){.interests,.beyond{grid-template-columns:1fr}}
+@media (max-width:760px){.interests,.beyond{grid-template-columns:1fr}}
 .interest,.bcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
 .interest{border-top:3px solid var(--accent)}
 .ihead{display:flex;align-items:center;gap:10px;margin-bottom:8px}
 .ico{width:30px;height:30px;border-radius:8px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:600 15px var(--mono)}
 .interest h3,.bcard h3{font-size:17px;margin:0}
 .interest p,.bcard p{margin:0;font-size:15px}
-.jump{margin-top:auto;padding-top:14px;align-self:flex-start;background:none;border:0;color:var(--accent);font:500 13px var(--mono);cursor:pointer;padding-left:0}
+.jump{margin-top:auto;padding-top:14px;align-self:flex-start;color:var(--accent);font:500 13px var(--mono)}
 .jump:hover{text-decoration:underline}
 .bcard .big{font-size:28px;line-height:1;margin-bottom:10px}
 .bcard h3{margin-bottom:6px}
 .award{display:flex;gap:10px;align-items:flex-start;background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;font-size:15px;margin:0}
 .award-ico{color:var(--accent);font-size:16px;line-height:1.5}
+@media (min-width:761px){.interests{grid-template-columns:repeat(3,1fr)}}
+.thesis{font-family:var(--serif);font-size:23px;line-height:1.35}
+.interest .ihead{align-items:flex-start}
+.interest .ihead h3{margin:2px 0 0;font-size:16px}
+.ico{flex:none}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:14px}
 </style>
 <script>
@@ -118,7 +131,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
     <nav>
       <a class="brand" href="#top">~/<span>giorgos</span></a>
       <div class="links">
-        <a href="#interests">Interests</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
@@ -136,9 +148,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
   <div class="hero">
     <div>
       <h1>Giorgos Theodorou</h1>
-      <p class="tag">CS @ NKUA </p>
-      <p>Hi! I'm Giorgos, a Computer Science student at the <a href="https://www.di.uoa.gr/en">National and Kapodistrian University of Athens</a>, finishing in June 2027. I'm from Paphos, Cyprus, and I'm still happily figuring out which corner of CS I want to call home.</p>
-      <p>Right now that's somewhere between <a href="#interests">security, low-level systems, compilers and neural networks</a>. They're more connected than they look. This summer I interned in Technology Consulting at <strong>EY Cyprus</strong>, building data-automation pipelines and OSINT tooling. When I'm not at a keyboard, I'm usually on a <a href="#beyond">basketball court or in the gym</a>.</p>
+      <p class="tag">Systems, AI &amp; security · CS @ NKUA</p>
+      <p class="thesis">I want to know how software works, how it learns, and how it breaks.</p>
+      <p>Hi! I'm Giorgos, a Computer Science student at the <a href="https://www.di.uoa.gr/en">National and Kapodistrian University of Athens</a>, finishing in June 2027. I've worked in a team of three on <a href="#p-systems">an in-memory join engine that runs 18.6× faster than its baseline</a>, and written a <a href="#p-systems">scheduler for the xv6 kernel</a>, a <a href="#p-ai">constraint solver for radio frequencies</a> and <a href="#p-security">exploits that turn memory bugs into root shells</a>.</p>
+      <p>In summer 2026 I interned at <a href="#experience"><strong>EY Cyprus</strong></a>, building data-automation pipelines and OSINT tooling. I was also a teaching assistant for Introduction to Programming in fall 2026, and Data Structures is next in spring 2027.</p>
+      <p><strong>I'm looking for a job in systems, AI or security, and I can start anytime.</strong></p>
       <div class="contact">
         <a class="btn primary" href="mailto:giorgostheodorou25@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
@@ -152,29 +166,23 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
     <img class="photo" src="assets/giorgos.jpeg" alt="Giorgos Theodorou">
   </div>
 
-  <section id="interests">
-    <h2>What I'm curious about</h2>
-    <p class="lead">I haven't picked a single lane yet, and for now I'm happy about that. These are the four directions that keep pulling me in.</p>
+  <section id="focus">
+    <h2>What I focus on</h2>
     <div class="interests">
       <article class="interest">
-        <div class="ihead"><span class="ico">⛨</span><h3>Security</h3></div>
-        <p>What fascinates me is how almost everything around us can turn into a vulnerability. Some of the things we use every day are unsafe only because "that's how it's always been done." I like finding the gap between how something is supposed to work and how it actually does.</p>
-        <button class="jump" data-f="security">See security projects →</button>
+        <div class="ihead"><span class="ico">⚙</span><h3>Systems: how it works</h3></div>
+        <p>Kernels, concurrency and compilers taught me how the machine really works underneath. What I enjoy most is using that understanding to squeeze time out of something.</p>
+        <a class="jump" href="#p-systems">See systems projects →</a>
       </article>
       <article class="interest">
-        <div class="ihead"><span class="ico">⚙</span><h3>Systems</h3></div>
-        <p>Kernels and concurrency taught me how the machine really works underneath. What I enjoy most is using that understanding to squeeze time out of something, or to see how it breaks, which is where systems meet security. Honestly, it's also just fun to know how it all fits together.</p>
-        <button class="jump" data-f="systems">See systems projects →</button>
+        <div class="ihead"><span class="ico">◉</span><h3>AI: how it learns</h3></div>
+        <p>I'm taking a Deep Learning class this semester and it has completely hooked me. Before that I came at AI through constraint solving and data mining.</p>
+        <a class="jump" href="#p-ai">See AI project →</a>
       </article>
       <article class="interest">
-        <div class="ihead"><span class="ico">λ</span><h3>Compilers</h3></div>
-        <p>Compilers was one of my favourite classes: watching plain text turn into structure, then meaning, then machine code. I'd like to explore where compilers meet security and blockchain, such as smart-contract languages, bytecode, and the bugs that slip through translation.</p>
-        <button class="jump" data-f="compilers">See compiler projects →</button>
-      </article>
-      <article class="interest">
-        <div class="ihead"><span class="ico">◉</span><h3>AI</h3></div>
-        <p>I'm taking a Deep Learning class this semester and it has completely hooked me. It's an exciting field to be learning while it's still taking shape. Before that I came at AI through constraint solving, data mining techniques and through data automation at EY.</p>
-        <button class="jump" data-f="ai">See AI &amp; data projects →</button>
+        <div class="ihead"><span class="ico">⛨</span><h3>Security: how it breaks</h3></div>
+        <p>I like finding the gap between how something is supposed to work and how it actually does. Knowing the system underneath is what makes that possible.</p>
+        <a class="jump" href="#p-security">See security projects →</a>
       </article>
     </div>
   </section>
@@ -184,84 +192,116 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
     <div class="item">
       <div class="when">Summer 2026</div>
       <div>
-        <h3>Technology Consulting Intern — EY Cyprus</h3>
+        <h3>Technology Consulting Intern, EY Cyprus</h3>
         <div class="sub">Nicosia, Cyprus</div>
         <ul class="pts">
+          <li>Developed Python automation wrappers around OSINT tools (SpiderFoot, Amass) to centralize reconnaissance data collection, feeding structured intelligence into phishing-simulation tooling for cybersecurity engagements.</li>
           <li>Built a Python automation pipeline (pandas, pdfplumber, regex) that extracts structured data from invoice and statement PDFs and reconciles it against database records, cutting down manual review work.</li>
           <li>Designed and shipped a Streamlit dashboard surfacing reconciliation results and exceptions for client reporting.</li>
-          <li>Developed Python automation wrappers around OSINT tools (SpiderFoot, Amass) to centralize reconnaissance data collection, feeding structured intelligence into phishing-simulation tooling for cybersecurity engagements.</li>
         </ul>
         <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Streamlit</span><span class="chip">OSINT</span><span class="chip">Kali Linux</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when">2026 – 2027</div>
+      <div>
+        <h3>Teaching Assistant, NKUA</h3>
+        <div class="sub">Introduction to Programming, fall 2026 · Data Structures, spring 2027 (upcoming)</div>
+        <ul class="pts">
+          <li>Introduction to Programming: labs with 20–30 students, and reviewing assignment handouts.</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section id="projects">
     <h2>Projects</h2>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button data-f="all" aria-pressed="true">All</button>
-      <button data-f="security" aria-pressed="false">Security</button>
-      <button data-f="systems" aria-pressed="false">Systems</button>
-      <button data-f="compilers" aria-pressed="false">Compilers</button>
-      <button data-f="ai" aria-pressed="false">AI &amp; Data</button>
-    </div>
+    <h3 class="group" id="p-systems">Systems</h3>
     <div class="grid">
-
-      <article class="card" data-tags="security">
-        <h3>Stack Buffer Overflow Exploit</h3>
-        <p>Reverse-engineered a legacy C network-utility binary from a Docker image, found a stack buffer overflow, and wrote a pwntools exploit that reliably spawns a root shell. Also added a DevSecOps CI pipeline (GitHub Actions + Docker Scout) producing SBOM/SCA vulnerability reports.</p>
-        <a class="repo" href="https://github.com/theodoroug13/bufOverflow">→ bufOverflow</a>
-        <div class="chips"><span class="chip">C</span><span class="chip">pwntools</span><span class="chip">GDB</span><span class="chip">Docker Scout</span></div>
+      <article class="card wide">
+        <h3>In-Memory Join Engine</h3>
+        <p class="result"><strong>18.6× faster</strong> than the baseline on the 113 Join Order Benchmark queries, single-threaded: 149 s down to 8 s.</p>
+        <p>A C++ query executor built in a team of three for a university course, based on the SIGMOD 2025 programming contest.</p>
+        <ul class="pts">
+          <li><strong>Data movement and hashing:</strong> we compared row, column and late-materialized intermediate results, three join hash tables and three hash functions. The version behind the 18.6× uses late materialization and an unchained hash table with Bloom-filter tags and CRC32C.</li>
+          <li><strong>Vectorized pipelines:</strong> we then added string joins, semi-join and SIMD filters, and tested vectorized against compiled execution. Vectorized won, and profiling pointed to how each one handles cache misses.</li>
+          <li><strong>In progress:</strong> parallel execution with work stealing and NUMA-aware scheduling.</li>
+        </ul>
+        <div class="how">
+          <h4>How we worked: our designs, Codex's speed</h4>
+          <p>An AI agent can write code fast, but only as well as you can explain the system to it. For each idea we wrote the spec ourselves, Codex implemented it, and we tested and benchmarked the result before deciding whether to keep it. That let us measure 29 versions across two assignments.</p>
+          <p><strong>What I caught:</strong> in one version, a faster result on the string queries was masking a big slowdown on the others in the combined total. I compared the two query sets separately and found that Codex had undone an earlier scan optimization. Working out why the string queries had sped up then led me to a flaw in our own scan reads. My fix, a slot index for pages with NULLs, made the string queries <strong>2.87× faster</strong>, with no slowdown on the rest.</p>
+          <p>I also spotted that the Bloom-filter tag was a function call on every probed row. Inlining it made the 113 benchmark queries <strong>1.15× faster</strong>.</p>
+        </div>
+        <span class="status">Team project · private repository for now</span>
+        <div class="chips"><span class="chip">C++</span><span class="chip">query execution</span><span class="chip">hash joins</span><span class="chip">SIMD</span><span class="chip">cache profiling</span><span class="chip">agentic workflow</span></div>
       </article>
 
-      <article class="card" data-tags="security">
-        <h3>Format-String Exploit</h3>
-        <p>Found and exploited a format-string vulnerability in a dockerized service to gain arbitrary memory read/write, then spawned a root shell via an automated Python exploit.</p>
-        <a class="repo" href="https://github.com/theodoroug13/formatString">→ formatString</a>
-        <div class="chips"><span class="chip">Python</span><span class="chip">pwntools</span><span class="chip">GDB</span></div>
-      </article>
-
-      <article class="card" data-tags="systems">
+      <article class="card">
         <h3>xv6 MLFQ Scheduler</h3>
         <p>Replaced xv6-riscv's round-robin scheduler with a 4-level Multi-Level Feedback Queue, added a system call returning a process-info snapshot, and a user tool showing per-process state, priority and size.</p>
         <a class="repo" href="https://github.com/theodoroug13/xv6-scheduler-project">→ xv6-scheduler-project</a>
         <div class="chips"><span class="chip">C</span><span class="chip">xv6-riscv</span><span class="chip">kernel</span></div>
       </article>
 
-      <article class="card" data-tags="systems">
+      <article class="card">
         <h3>Job Management System</h3>
         <p>Multi-client job submission and queueing system: a TCP server accepts concurrent clients and dispatches jobs across POSIX threads for parallel processing.</p>
         <a class="repo" href="https://github.com/theodoroug13?tab=repositories">→ GitHub</a>
         <div class="chips"><span class="chip">C</span><span class="chip">TCP sockets</span><span class="chip">pthreads</span></div>
       </article>
 
-      <article class="card" data-tags="compilers">
+      <article class="card">
         <h3>Semantic Analyzer</h3>
         <p>A 4-pass semantic analyzer — symbol tables, type checking, overriding/overloading validation, and field/method offset calculation — using the visitor pattern over a JavaCC/JTB-generated AST.</p>
         <a class="repo" href="https://github.com/theodoroug13/compilers-hw2">→ compilers-hw2</a>
         <div class="chips"><span class="chip">Java</span><span class="chip">JavaCC</span><span class="chip">JTB</span></div>
       </article>
 
-      <article class="card" data-tags="compilers">
+      <article class="card">
         <h3>Recursive-Descent Parser</h3>
         <p>Hand-written lexer and recursive-descent parser handling custom operator precedence and associativity.</p>
         <a class="repo" href="https://github.com/theodoroug13/compilers-hw1">→ compilers-hw1</a>
         <div class="chips"><span class="chip">Java</span><span class="chip">JFlex</span><span class="chip">CUP</span></div>
       </article>
 
-      <article class="card" data-tags="ai">
+      <article class="card wide">
+        <h3>Parallel Systems</h3>
+        <p>Parallel programming work this semester, on shared memory with pthreads and OpenMP and across processes with MPI.</p>
+        <span class="status">In progress</span>
+        <div class="chips"><span class="chip">pthreads</span><span class="chip">OpenMP</span><span class="chip">MPI</span></div>
+      </article>
+    </div>
+    <h3 class="group" id="p-ai">AI</h3>
+    <div class="grid">
+      <article class="card wide">
         <h3>RLFAP Constraint Solver</h3>
         <p>Modeled the Radio Link Frequency Assignment Problem as a CSP, with robust parsing of standard instance files (variables, domains, constraints) and search-based solving.</p>
         <a class="repo" href="https://github.com/theodoroug13/rlfa-problem">→ rlfa-problem</a>
         <div class="chips"><span class="chip">Python</span><span class="chip">CSP</span><span class="chip">search</span></div>
       </article>
+    </div>
+    <h3 class="group" id="p-security">Security</h3>
+    <div class="grid">
+      <article class="card">
+        <h3>Stack Buffer Overflow Exploit</h3>
+        <p>Reverse-engineered a legacy C network-utility binary from a Docker image, found a stack buffer overflow, and wrote a pwntools exploit that reliably spawns a root shell. Also added a DevSecOps CI pipeline (GitHub Actions + Docker Scout) producing SBOM/SCA vulnerability reports.</p>
+        <a class="repo" href="https://github.com/theodoroug13/bufOverflow">→ bufOverflow</a>
+        <div class="chips"><span class="chip">C</span><span class="chip">pwntools</span><span class="chip">GDB</span><span class="chip">Docker Scout</span></div>
+      </article>
 
-      <article class="card" data-tags="security">
+      <article class="card">
+        <h3>Format-String Exploit</h3>
+        <p>Found and exploited a format-string vulnerability in a dockerized service to gain arbitrary memory read/write, then spawned a root shell via an automated Python exploit.</p>
+        <a class="repo" href="https://github.com/theodoroug13/formatString">→ formatString</a>
+        <div class="chips"><span class="chip">Python</span><span class="chip">pwntools</span><span class="chip">GDB</span></div>
+      </article>
+
+      <article class="card wide">
         <h3>Web &amp; Crypto CTFs</h3>
         <p>Coursework challenges: SQL injection and reflected/stored XSS to bypass authentication and exfiltrate data; breaking weak or misused symmetric-cipher configurations to recover plaintext and keys.</p>
         <div class="chips"><span class="chip">SQLi</span><span class="chip">XSS</span><span class="chip">cryptanalysis</span></div>
       </article>
-
     </div>
   </section>
 
@@ -270,15 +310,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
     <div class="item">
       <div class="when">2022 – 2027</div>
       <div>
-        <h3>BSc Computer Science — NKUA</h3>
+        <h3>BSc Computer Science, NKUA</h3>
         <div class="sub">Athens, Greece · GPA 8.48/10 · expected June 2027</div>
-      </div>
-    </div>
-    <div class="item">
-      <div class="when">2019 – 2022</div>
-      <div>
-        <h3>Lyceum A' of Ethnarch Makarios III</h3>
-        <div class="sub">Paphos, Cyprus · 19.88/20 · Advanced Physics, Mathematics, Computer Science</div>
+        <ul class="pts">
+          <li>Operating Systems 9/10, Systems Programming 9.5/10, Compilers 10/10, Artificial Intelligence I 9.5/10, Data Mining Techniques 9.5/10, Computer Systems Security 9/10</li>
+        </ul>
       </div>
     </div>
     <div class="item">
@@ -312,7 +348,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
       <div class="bcard">
         <div class="big">🏀</div>
         <h3>Basketball</h3>
-        <p>Basketball has been a big part of my life. I captained a team that won the Cyprus national championship three times, then went on to play at men's level in both official and semi-official leagues, both in Cyprus and Athens . Most of what I know about leadership, pressure and showing up for teammates, I learned on a court.</p>
+        <p>Basketball has been a big part of my life. I captained a team that won the Cyprus national championship three times, then went on to play at men's level in both official and semi-official leagues, both in Cyprus and Athens. Most of what I know about leadership, pressure and showing up for teammates, I learned on a court.</p>
       </div>
       <div class="bcard">
         <div class="big">🏋️</div>
@@ -340,17 +376,6 @@ document.getElementById("theme").addEventListener("click",function(){
   r.dataset.theme=dark?"light":"dark";
   try{localStorage.setItem("theme",r.dataset.theme)}catch(e){}
 });
-
-// project filters
-var btns=document.querySelectorAll(".filters button"),cards=document.querySelectorAll(".card");
-function filter(f){
-  btns.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.f===f)});
-  cards.forEach(function(c){c.hidden=!(f==="all"||c.dataset.tags.split(" ").indexOf(f)>-1)});
-}
-btns.forEach(function(b){b.addEventListener("click",function(){filter(b.dataset.f)})});
-document.querySelectorAll(".jump").forEach(function(j){j.addEventListener("click",function(){
-  filter(j.dataset.f);document.getElementById("projects").scrollIntoView();
-})});
 
 // active nav link
 var links=document.querySelectorAll(".links a");
