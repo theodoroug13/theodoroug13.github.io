@@ -64,6 +64,9 @@ h2::before{content:"// ";color:var(--accent)}
 .when{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:3px}
 .item h3{font-size:17px;font-weight:600;margin:0}
 .sub{color:var(--muted);font-size:15px;margin:2px 0 8px}
+.item h3.org{font-size:21px;line-height:1.3}
+.role{font-size:16px;font-weight:600;margin:16px 0 6px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px}
+.role span{font:400 13px/1.9 var(--mono);color:var(--muted)}
 ul.pts{margin:0;padding-left:18px}
 ul.pts li{margin-bottom:6px}
 @media (max-width:640px){.item{grid-template-columns:1fr;gap:4px}}
@@ -150,8 +153,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
       <h1>Giorgos Theodorou</h1>
       <p class="tag">Systems, AI &amp; security · CS @ NKUA</p>
       <p class="thesis">I want to know how software works, how it learns, and how it breaks.</p>
-      <p>Hi! I'm Giorgos, a Computer Science student at the <a href="https://www.di.uoa.gr/en">National and Kapodistrian University of Athens</a>, finishing in June 2027. I've worked in a team of three on <a href="#p-systems">an in-memory join engine that runs 18.6× faster than its baseline</a>, and written a <a href="#p-systems">scheduler for the xv6 kernel</a>, a <a href="#p-ai">constraint solver for radio frequencies</a> and <a href="#p-security">exploits that turn memory bugs into root shells</a>.</p>
-      <p>In summer 2026 I interned at <a href="#experience"><strong>EY Cyprus</strong></a>, building data-automation pipelines and OSINT tooling. I was also a teaching assistant for Introduction to Programming in fall 2026, and Data Structures is next in spring 2027.</p>
+      <p>Hi! I'm Giorgos, a Computer Science student at the <a href="https://www.di.uoa.gr/en">National and Kapodistrian University of Athens</a>, finishing in June 2027. I've worked in a team of three on <a href="#p-systems">an in-memory join engine that runs 18.6× faster than its baseline</a>, and written a <a href="#p-systems">scheduler for the xv6 kernel</a>, the <a href="#p-ai">feature pipeline for a music genre classifier</a> and <a href="#p-security">exploits that turn memory bugs into root shells</a>.</p>
+      <p>In summer 2026 I interned at <a href="#experience"><strong>EY Cyprus</strong></a>, where I led two proofs of concept: a social engineering reconnaissance engine and an invoice automation pipeline. I'm also a teaching assistant and peer tutor at my university, for Introduction to Programming and, from spring 2027, Data Structures.</p>
       <p><strong>I'm looking for a job in systems, AI or security, and I can start anytime.</strong></p>
       <div class="contact">
         <a class="btn primary" href="mailto:giorgostheodorou25@gmail.com">
@@ -176,7 +179,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
       </article>
       <article class="interest">
         <div class="ihead"><span class="ico">◉</span><h3>AI: how it learns</h3></div>
-        <p>I'm taking a Deep Learning class this semester and it has completely hooked me. Before that I came at AI through constraint solving and data mining.</p>
+        <p>I'm taking a Deep Learning class this semester and it has completely hooked me. Before that I came at AI through data mining, turning messy audio and text data into something a model can use.</p>
         <a class="jump" href="#p-ai">See AI project →</a>
       </article>
       <article class="interest">
@@ -190,25 +193,40 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
   <section id="experience">
     <h2>Experience</h2>
     <div class="item">
-      <div class="when">Summer 2026</div>
+      <div class="when">July – August 2026</div>
       <div>
-        <h3>Technology Consulting Intern, EY Cyprus</h3>
-        <div class="sub">Nicosia, Cyprus</div>
+        <h3 class="org">EY Cyprus</h3>
+        <div class="sub">Technology Consulting Intern · Nicosia, Cyprus</div>
+        <h4 class="role">Cybersecurity Team: Social Engineering Reconnaissance Engine</h4>
         <ul class="pts">
-          <li>Developed Python automation wrappers around OSINT tools (SpiderFoot, Amass) to centralize reconnaissance data collection, feeding structured intelligence into phishing-simulation tooling for cybersecurity engagements.</li>
-          <li>Built a Python automation pipeline (pandas, pdfplumber, regex) that extracts structured data from invoice and statement PDFs and reconciles it against database records, cutting down manual review work.</li>
-          <li>Designed and shipped a Streamlit dashboard surfacing reconciliation results and exceptions for client reporting.</li>
+          <li>Led a PoC for a new service that tests EY clients' resistance to social engineering.</li>
+          <li>Automated OSINT collection with Amass, SpiderFoot and theHarvester.</li>
+          <li>Implemented a custom reconciliation engine that outputs a client's likely employee names, job titles, emails and software, for targeted, authorized phishing attacks.</li>
+          <li>Presented the project to a major financial services client.</li>
         </ul>
-        <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Streamlit</span><span class="chip">OSINT</span><span class="chip">Kali Linux</span></div>
+        <h4 class="role">Platforms Team: Invoice Automation Pipeline and Dashboard</h4>
+        <ul class="pts">
+          <li>Led a PoC to automate a client's invoice data collection.</li>
+          <li>Automated PDF data extraction and reconciliation with database records in Python (pandas, pdfplumber, regex).</li>
+          <li>Implemented a Streamlit dashboard for end users to explore the results.</li>
+          <li>Presented the PoC to the team's seniors and managers.</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">OSINT</span><span class="chip">Kali Linux</span><span class="chip">pandas</span><span class="chip">Streamlit</span></div>
       </div>
     </div>
     <div class="item">
       <div class="when">2026 – 2027</div>
       <div>
-        <h3>Teaching Assistant, NKUA</h3>
-        <div class="sub">Introduction to Programming, fall 2026 · Data Structures, spring 2027 (upcoming)</div>
+        <h3 class="org">University of Athens (NKUA)</h3>
+        <div class="sub">Teaching Assistant and Peer Tutor · Athens, Greece</div>
+        <h4 class="role">Introduction to Programming <span>September 2026 – January 2027</span></h4>
         <ul class="pts">
-          <li>Introduction to Programming: labs with 20–30 students, and reviewing assignment handouts.</li>
+          <li>Ran weekly labs for 20–30 students: explained the theory, handed out exercises and helped students reach solutions.</li>
+          <li>Taught basic to advanced C: recursion, pointers, memory allocation, structs, algorithm complexity, and Git.</li>
+        </ul>
+        <h4 class="role">Data Structures <span>Spring 2027 (upcoming)</span></h4>
+        <ul class="pts">
+          <li>Implementing data structures in C: linked lists, hash maps, and trees, including AVL trees, B-trees and B+ trees.</li>
         </ul>
       </div>
     </div>
@@ -231,7 +249,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
           <h4>How we worked: our designs, Codex's speed</h4>
           <p>An AI agent can write code fast, but only as well as you can explain the system to it. For each idea we wrote the spec ourselves, Codex implemented it, and we tested and benchmarked the result before deciding whether to keep it. That let us measure 29 versions across two assignments.</p>
           <p><strong>What I caught:</strong> in one version, a faster result on the string queries was masking a big slowdown on the others in the combined total. I compared the two query sets separately and found that Codex had undone an earlier scan optimization. Working out why the string queries had sped up then led me to a flaw in our own scan reads. My fix, a slot index for pages with NULLs, made the string queries <strong>2.87× faster</strong>, with no slowdown on the rest.</p>
-          <p>I also spotted that the Bloom-filter tag was a function call on every probed row. Inlining it made the 113 benchmark queries <strong>1.15× faster</strong>.</p>
+          <p><strong>My other optimizations:</strong> vectorized pipelines (1.4× over row-at-a-time), SIMD key filters (1.3×), semi-join filters (1.2×), and inlining the Bloom-filter tag, which had been a function call on every probed row (1.1×). I also benchmarked the hash functions that led us to CRC32C.</p>
         </div>
         <span class="status">Team project · private repository for now</span>
         <div class="chips"><span class="chip">C++</span><span class="chip">query execution</span><span class="chip">hash joins</span><span class="chip">SIMD</span><span class="chip">cache profiling</span><span class="chip">agentic workflow</span></div>
@@ -275,10 +293,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
     <h3 class="group" id="p-ai">AI</h3>
     <div class="grid">
       <article class="card wide">
-        <h3>RLFAP Constraint Solver</h3>
-        <p>Modeled the Radio Link Frequency Assignment Problem as a CSP, with robust parsing of standard instance files (variables, domains, constraints) and search-based solving.</p>
-        <a class="repo" href="https://github.com/theodoroug13/rlfa-problem">→ rlfa-problem</a>
-        <div class="chips"><span class="chip">Python</span><span class="chip">CSP</span><span class="chip">search</span></div>
+        <h3>Music Genre Classification from Audio and Lyrics</h3>
+        <p>Team-of-two data mining project. I built the feature pipeline for 34,915 songs: merging genre, audio and lyrics data, applying PCA and training Word2Vec embeddings.</p>
+        <p>Combining both sources gave the team's best five-genre SVM, with a macro-F1 of 0.40, against 0.36 for audio alone and 0.29 for lyrics alone.</p>
+        <a class="repo" href="https://github.com/Hadjitofis-Theodorou/DataMiningProject">→ DataMiningProject</a>
+        <div class="chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Word2Vec</span><span class="chip">PCA</span><span class="chip">SVM</span></div>
       </article>
     </div>
     <h3 class="group" id="p-security">Security</h3>
@@ -313,7 +332,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
         <h3>BSc Computer Science, NKUA</h3>
         <div class="sub">Athens, Greece · GPA 8.48/10 · expected June 2027</div>
         <ul class="pts">
-          <li>Operating Systems 9/10, Systems Programming 9.5/10, Compilers 10/10, Database Systems Implementation 10/10, Artificial Intelligence I 9.5/10, Data Mining Techniques 9.5/10, Computer Systems Security 9/10</li>
+          <li>Compilers 10/10, Database Systems Implementation 10/10, Systems Programming 9.5/10, Operating Systems 9/10, Computer Systems Security 9/10, Data Mining Techniques 9.5/10, Artificial Intelligence I 9.5/10</li>
         </ul>
       </div>
     </div>
@@ -329,10 +348,10 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
   <section id="skills">
     <h2>Skills</h2>
     <dl class="skills">
-      <dt>Systems &amp; security</dt><dd>POSIX threads/IPC, TCP sockets, GDB, Valgrind, Ghidra, pwntools, Kali Linux</dd>
+      <dt>Systems &amp; security</dt><dd>POSIX threads/IPC, OpenMP, MPI, TCP sockets, SIMD (AVX2), GDB, Valgrind, Ghidra, pwntools, Kali Linux</dd>
       <dt>Languages</dt><dd>C, C++, Java, Python, SQL, JavaScript</dd>
       <dt>Agentic development</dt><dd>Codex, writing implementation specs for agents, testing and benchmarking agent-written code</dd>
-      <dt>AI &amp; data</dt><dd>neural networks (currently: Deep Learning), CSP/search, clustering, PyTorch, pandas, pdfplumber, Jupyter</dd>
+      <dt>AI &amp; data</dt><dd>neural networks (currently: Deep Learning), scikit-learn, pandas, PyTorch, Word2Vec, sentence embeddings, clustering, Jupyter</dd>
       <dt>Frameworks</dt><dd>React, Streamlit, JFlex/CUP/JavaCC</dd>
       <dt>Tools</dt><dd>Git, Docker, GitHub Actions, MySQL, Make, Linux </dd>
     </dl>
